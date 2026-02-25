@@ -1,0 +1,8 @@
+build/
+backup/
+.vscode/
+
+CMakeCache.txt
+notes.md
+
+*.log
